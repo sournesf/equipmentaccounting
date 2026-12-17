@@ -1,0 +1,16 @@
+# Системные файлы macOS
+.DS_Store
+# Файлы Visual Studio Code
+.vscode/
+# Результаты сборки .NET
+bin/
+obj/
+# Личные настройки Visual Studio
+.vs/
+# Файлы конфигурации с секретами
+appsettings.Development.json
+.env
+.env.*
+# Временные файлы
+*.tmp
+*.log
